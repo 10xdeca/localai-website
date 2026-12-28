@@ -1637,10 +1637,29 @@ h1, h2, h3, h4, h5, h6,
 
 .cosmos-event-detail-meta i { color: var(--color-events); opacity: 0.75; }
 
+.cosmos-event-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.cosmos-rsvp-btn {
+  font-size: 1.15rem;
+  padding: 0.75rem 1.75rem;
+}
+[data-bs-theme="dark"] .cosmos-rsvp-btn { color: #04211e !important; }
+
+/* Lets the calendar menu open past the bottom of the hero */
+.page-event .cosmos-page-hero {
+  overflow: visible;
+  z-index: 2;
+}
+
 .cosmos-add-to-calendar {
   position: relative;
   display: inline-block;
-  margin-top: 0.25rem;
 }
 
 .cosmos-add-to-calendar__toggle {

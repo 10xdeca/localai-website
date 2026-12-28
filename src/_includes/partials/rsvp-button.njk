@@ -1,0 +1,4 @@
+{# Shown on upcoming events that set rsvpUrl. Optional rsvpLabel changes the text, e.g. "Apply to attend" #}
+<a href="{{ rsvpUrl }}" class="btn cosmos-glow-btn cosmos-glow-btn--events cosmos-rsvp-btn" target="_blank" rel="noopener">
+  {{ rsvpLabel or "RSVP" }}<i class="bi bi-box-arrow-up-right ms-2 small" aria-hidden="true"></i><span class="visually-hidden"> (opens in a new tab)</span>
+</a>
