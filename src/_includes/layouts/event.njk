@@ -4,6 +4,13 @@ fullWidth: true
 bodyClass: page-event
 ---
 
+{%- set showRsvp = false %}
+{%- if rsvpUrl %}
+  {%- for e in collections.upcomingEvents %}
+    {%- if e.url == page.url %}{% set showRsvp = true %}{% endif %}
+  {%- endfor %}
+{%- endif %}
+
 <!-- ── EVENT HERO ────────────────────────── -->
 <section class="cosmos-page-hero cosmos-page-hero--events">
   <div class="container">
@@ -15,7 +22,10 @@ bodyClass: page-event
         <div class="cosmos-event-detail-meta">
           {% include "partials/event-details.njk" %}
         </div>
-        {% include "partials/add-to-calendar.njk" %}
+        <div class="cosmos-event-actions">
+          {% if showRsvp %}{% include "partials/rsvp-button.njk" %}{% endif %}
+          {% include "partials/add-to-calendar.njk" %}
+        </div>
         {% endif %}
       </div>
       {% if image %}
@@ -65,9 +75,10 @@ bodyClass: page-event
     {% include "partials/gallery.njk" %}
     {%- endif %}
 
-    <div class="d-flex gap-3 mt-5 flex-wrap">
+    <div class="d-flex gap-3 mt-5 flex-wrap align-items-center">
+      {% if showRsvp %}{% include "partials/rsvp-button.njk" %}{% endif %}
       <a href="/events/" class="btn btn-outline-primary"><i class="bi bi-arrow-left me-2"></i>All Events</a>
-      <a href="https://lu.ma/localai" class="btn cosmos-glow-btn cosmos-glow-btn--events" target="_blank" rel="noopener">
+      <a href="https://lu.ma/localai" class="btn {% if showRsvp %}btn-outline-primary{% else %}cosmos-glow-btn cosmos-glow-btn--events{% endif %}" target="_blank" rel="noopener">
         <i class="bi bi-calendar-plus me-2"></i>Follow for events<i class="bi bi-box-arrow-up-right ms-2 small"></i>
       </a>
     </div>
