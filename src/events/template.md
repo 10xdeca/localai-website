@@ -15,3 +15,10 @@ rsvpLabel: RSVP
 ### {{title}}
 {{description}}
 
+{% sponsor
+  role="Venue sponsor",
+  name="Outer Space Hub",
+  link="https://example.com",
+  image="https://example.com/logo.png",
+  about="One line about the sponsor."
+%}
