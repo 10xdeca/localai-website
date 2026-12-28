@@ -17,7 +17,7 @@
   <rect x="24" y="24" width="1032" height="1032" fill="none" stroke="#077a6e" stroke-opacity="0.25" stroke-width="2"/>
   <circle cx="540" cy="760" r="430" fill="url(#glow)"/>
   <text x="72" y="150" text-anchor="start" font-family="Orbitron, monospace" font-size="62" font-weight="700" fill="#077a6e" fill-opacity="1">localAI 2026</text>
-  <text x="72" y="244" text-anchor="start" font-family="Orbitron, monospace" font-size="82" font-weight="700" fill="#077a6e" fill-opacity="1">Show &amp; Tell Day</text>
+  <text x="72" y="244" text-anchor="start" font-family="Orbitron, monospace" font-size="82" font-weight="700" fill="#077a6e" fill-opacity="1">EOY Show &amp; Tell</text>
   <line x1="72" y1="286" x2="520" y2="286" stroke="#077a6e" stroke-opacity="0.35" stroke-width="3"/>
   <text x="72" y="358" text-anchor="start" font-family="'Plus Jakarta Sans', sans-serif" font-size="50" font-weight="700" fill="#0a3330" fill-opacity="1">Thursday, 31st December 2026</text>
   <text x="72" y="418" text-anchor="start" font-family="'Plus Jakarta Sans', sans-serif" font-size="46" font-weight="600" fill="#0a4a44" fill-opacity="1">11:00 AM to 4:00 PM</text>
@@ -67,5 +67,5 @@
   <polygon points="784.2,818.6 859.9,862.3 859.9,949.7 784.2,993.4 708.5,949.7 708.5,862.3" stroke-linejoin="round" fill="#fff" stroke="#077a6e" stroke-opacity="0.45" stroke-width="2.5"/>
   <svg x="741.0" y="862.8" width="86.5" height="86.5" viewBox="0 0 24 24" color="#0a3330" fill="currentColor" fill-rule="evenodd"><path clip-rule="evenodd" d="M17.697 12c0 4.97-3.962 9-8.849 9C3.962 21 0 16.97 0 12s3.962-9 8.848-9c4.887 0 8.849 4.03 8.849 9zm-3.636 0c0 2.928-2.334 5.301-5.213 5.301-2.878 0-5.212-2.373-5.212-5.301S5.97 6.699 8.848 6.699c2.88 0 5.213 2.373 5.213 5.301z"></path><path d="M24 3h-3.394v18H24V3z"></path></svg>
   <text x="1008" y="1030" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="26" font-weight="600" fill="#077a6e" fill-opacity="0.8">localai.xdeca.com</text>
-  <text x="72" y="1030" text-anchor="start" font-family="'Plus Jakarta Sans', sans-serif" font-size="26" font-weight="700" fill="#077a6e" fill-opacity="1">Demos, talks and breakout rooms</text>
+  <text x="72" y="1030" text-anchor="start" font-family="'Plus Jakarta Sans', sans-serif" font-size="26" font-weight="700" fill="#077a6e" fill-opacity="1">Talks online too, breakouts in person</text>
 </svg>

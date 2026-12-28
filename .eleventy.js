@@ -121,6 +121,19 @@ module.exports = function (eleventyConfig) {
     return dayEnd.add(PAST_EVENT_GRACE_HOURS, 'hour');
   }
 
+  // {% sponsor role="", name="", link="", image="", about="" %}
+  // Put one anywhere in a page, as many as you like. image can be a site path or any image URL.
+  eleventyConfig.addNunjucksShortcode("sponsor", function (details = {}) {
+    const text = (key) => md.utils.escapeHtml(String(details[key] || "").trim());
+    const linked = (inner, extra = "") => details.link
+      ? `<a href="${text("link")}" target="_blank" rel="noopener"${extra}>${inner}</a>`
+      : `<span${extra}>${inner}</span>`;
+    const logo = details.image ? linked(`<img src="${text("image")}" alt="${text("name")}">`, ' class="cosmos-sponsor__logo"') : "";
+    const role = details.role ? `${text("role")}: ` : "";
+    const about = details.about ? `<br>${text("about")}` : "";
+    return `<div class="cosmos-sponsor">${logo}<p><strong>${role}${linked(text("name"))}</strong>${about}</p></div>`;
+  });
+
   //admin is left unprocessed and copied to site
   eleventyConfig.ignores.add("src/admin/index.html");
   eleventyConfig.ignores.add("src/admin/**/*.html");
