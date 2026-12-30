@@ -33,13 +33,6 @@
       "qr": "/assets/images/signal-qr.png",
       "joinHref": "https://signal.group/#CjQKIHZrZTIxzHafWjZyC9xhkgR_TR5vJLax3inH7tcI8KkREhBeU4D-TGlNR8rPLZrp_Z9N",
       "active": true
-    },
-    {
-      "icon": "bi-whatsapp",
-      "name": "WhatsApp",
-      "qr": "/assets/images/whatsapp-qr.png",
-      "joinHref": "https://chat.whatsapp.com/Dedt78VhMWt3ilEurODCVa?s=qt&p=a&ilr=1",
-      "active": true
     }
   ],
   "subscribe": {
