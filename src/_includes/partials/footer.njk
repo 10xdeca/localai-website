@@ -11,7 +11,7 @@
     {% for col in footer.columns %}
     <div class="footer-col">
       <h6 class="cosmos-footer__heading">
-        <a href="{{ col.headingHref }}" class="cosmos-footer__heading-link{% if col.headingAccent %} cosmos-footer__heading-link--{{ col.headingAccent }}{% endif %}">
+        <a href="{{ col.headingHref }}" class="cosmos-footer__heading-link{% if col.brand %} cosmos-footer__heading-link--brand{% endif %}{% if col.headingAccent %} cosmos-footer__heading-link--{{ col.headingAccent }}{% endif %}">
           {% if col.headingIcon %}<i class="bi {{ col.headingIcon }} me-1"></i>{% endif %}{{ col.heading }}
         </a>
       </h6>

@@ -1,6 +1,6 @@
 ---
 title: "localAI Catchup - Melbourne #1"
-description: A relaxed local AI catchup at Inspire9 in Richmond, hear what others are working on and share your own perspective.
+description: A relaxed localAI catchup at Inspire9 in Richmond, hear what others are working on and share your own perspective.
 eventDate: 2026-07-30
 startTime: 6:00 PM
 endTime: 7:30 PM

@@ -321,8 +321,7 @@ h1, h2, h3, h4, h5, h6,
   font-size: 1.4rem;
   font-weight: 700;
   color: var(--color-primary);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
 
 .cosmos-nav-link {
@@ -465,8 +464,7 @@ h1, h2, h3, h4, h5, h6,
   font-size: 0.88rem;
   font-weight: 700;
   color: var(--color-primary);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
   display: block;
   margin-bottom: 0.75rem;
   text-decoration: none;
@@ -517,6 +515,9 @@ h1, h2, h3, h4, h5, h6,
   transition: opacity 0.2s;
 }
 .cosmos-footer__heading-link:hover { opacity: 1; text-decoration: underline; }
+/* The name is always written localAI, never in capitals */
+.cosmos-footer__heading-link--brand,
+.brand-name { text-transform: none; }
 .cosmos-footer__heading-link--resources { color: var(--color-resources); }
 .cosmos-footer__heading-link--chat { color: var(--color-chat); }
 

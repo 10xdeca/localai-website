@@ -1,7 +1,7 @@
 {
   "name": "localai-xdeca-website",
-  "version": "1.14.0",
-  "description": "Website for local AI Group — a community for running AI offline and privately on your own computer. Part of xdeca.com.",
+  "version": "1.15.0",
+  "description": "Website for localAI — a community for running AI offline and privately on your own computer. Part of xdeca.com.",
   "private": true,
   "scripts": {
     "build": "npx @11ty/eleventy && npx pagefind --site _site",
