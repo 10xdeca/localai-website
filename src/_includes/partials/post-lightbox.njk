@@ -1,0 +1,23 @@
+{# Opens a post's screenshots in a pop-up. Without JavaScript, the link opens the image itself. #}
+<dialog class="post-lightbox" id="post-lightbox" aria-label="Screenshot">
+  <button type="button" class="post-lightbox__close" aria-label="Close"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+  <img alt="">
+</dialog>
+<script>
+(function () {
+  var box = document.getElementById('post-lightbox');
+  if (!box || !box.showModal) return;
+  var big = box.querySelector('img');
+  document.querySelectorAll('.post-shot a').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return; // still opens in a new tab if asked to
+      e.preventDefault();
+      big.src = link.href;
+      big.alt = link.querySelector('img').alt;
+      box.showModal();
+    });
+  });
+  // A click anywhere closes it. Escape is built in.
+  box.addEventListener('click', function () { box.close(); });
+}());
+</script>
