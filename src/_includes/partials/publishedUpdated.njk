@@ -1,7 +1,6 @@
 {% if area.published or area.updated %}
-<p class="cosmos-meta-dates">
-  {% if area.published %}<span>Published {{ area.published | formatDate('MMM Do, YYYY') }}</span>{% endif %}
-  {% if area.published and area.updated %}<span class="cosmos-meta-dates__sep">&middot;</span>{% endif %}
-  {% if area.updated %}<span>Updated {{ area.updated | formatDate('MMM Do, YYYY') }}</span>{% endif %}
-</p>
+<div class="cosmos-page-dates">
+  {% if area.updated %}<p class="cosmos-page-dates__updated">Updated {{ area | areaUpdated(modelProviders) | formatDate('MMM Do, YYYY') }}</p>{% endif %}
+  {% if area.published %}<p class="cosmos-page-dates__created">Created {{ area.published | formatDate('MMM Do, YYYY') }}</p>{% endif %}
+</div>
 {% endif %}

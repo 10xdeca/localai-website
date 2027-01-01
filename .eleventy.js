@@ -459,6 +459,13 @@ module.exports = function (eleventyConfig) {
   });
 
   // Date formatting filter - uses site.json dateFormat as default
+  // When a guide was last updated. The Models guide fetches the latest releases on every build, so it
+  // was updated today, unless every fetch failed and the page is showing saved releases.
+  eleventyConfig.addFilter("areaUpdated", (area, providers) => {
+    const fetched = area.updatesOnBuild && (providers || []).some((p) => !p.latest.stale);
+    return fetched ? dayjs().tz(SITE_TIMEZONE).format("YYYY-MM-DD") : area.updated;
+  });
+
   // The day this build ran, in the site timezone (Netlify builds in UTC)
   eleventyConfig.addShortcode("buildDate", () => dayjs().tz(SITE_TIMEZONE).format("YYYY-MM-DD"));
 

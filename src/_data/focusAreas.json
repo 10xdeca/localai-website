@@ -85,6 +85,7 @@
       "linkText": "Explore models",
       "published": "2026-05-31",
       "updated": "2026-07-12",
+      "updatesOnBuild": true,
       "resources": [
         {
           "name": "Hugging Face",
