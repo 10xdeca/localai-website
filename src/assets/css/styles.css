@@ -2182,6 +2182,30 @@ h1, h2, h3, h4, h5, h6,
 
 .cosmos-recap-preview__body { padding: 1.25rem 1.5rem; display: flex; flex-direction: column; align-items: flex-start; }
 
+/* Event banners have text on them, so show the whole image instead of cropping */
+.cosmos-recap-preview--event { flex-wrap: wrap; align-items: center; gap: 0; }
+.cosmos-recap-preview--event:hover,
+.cosmos-recap-preview--event:focus-visible { border-color: var(--color-events); }
+.cosmos-recap-preview--event .cosmos-recap-preview__image { width: 200px; min-width: 0; height: auto; }
+.cosmos-recap-preview--event .cosmos-recap-preview__body { flex: 1 1 0; padding: 0.75rem 1.25rem; }
+.cosmos-recap-preview__heading {
+  flex: 0 0 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0.7rem 1.25rem;
+  border-bottom: 1px solid var(--color-border);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--color-events);
+}
+
+@media (max-width: 575.98px) {
+  .cosmos-recap-preview--event .cosmos-recap-preview__image { width: 40%; }
+}
+
 .cosmos-recap-preview__title {
   font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 1.1rem;
