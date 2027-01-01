@@ -1136,17 +1136,6 @@ h1, h2, h3, h4, h5, h6,
 }
 
 
-.cosmos-section__label {
-  font-family: 'Share Tech Mono', monospace;
-  font-size: 0.7rem;
-  font-weight: 400;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
-  color: var(--color-primary);
-  margin-bottom: 0.5rem;
-  opacity: 0.85;
-}
-
 .cosmos-section__title {
   font-family: 'Orbitron', monospace;
   font-size: clamp(1.35rem, 2.6vw, 2.1rem);
