@@ -3231,6 +3231,8 @@ a.cosmos-resource-card:hover {
 .cosmos-dropdown-item .tool-logo, .cosmos-nav-link--sub .tool-logo { width: 1.3em; height: 1.3em; margin-right: 0.45em; vertical-align: -0.3em; }
 .cosmos-dropdown-item--tool { display: flex; align-items: center; gap: 0.6rem; white-space: nowrap; padding-top: 0.7rem; padding-bottom: 0.7rem; }
 .cosmos-dropdown-item--tool .tool-logo { width: 1.9rem; height: 1.9rem; margin: 0; flex: none; }
+.cosmos-dropdown-item--icon { display: flex; align-items: center; gap: 0.65rem; white-space: nowrap; }
+.cosmos-dropdown-item--icon .bi { font-size: 1.1em; flex: none; }
 .cosmos-dropdown-item__title { display: block; }
 .cosmos-dropdown-item__sub { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.78rem; letter-spacing: 0; text-transform: none; opacity: 0.85; margin-top: 0.1rem; }
 .cosmos-dropdown-divider { border: 0; border-top: 1px solid rgba(var(--color-resources-rgb), 0.25); margin: 0.3rem 0; opacity: 1; }
