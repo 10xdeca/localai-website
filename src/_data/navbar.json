@@ -22,12 +22,12 @@
     "accent": "resources",
     "icon": "bi-book",
     "children": [
-      { "title": "Where to Start", "href": "/resources/getting-started/" },
-      { "title": "Models", "href": "/resources/models/" },
-      { "title": "Coding Harnesses", "href": "/resources/coding-harnesses/" },
-      { "title": "Connect Applications", "href": "/resources/connect-applications/" },
-      { "title": "TTS & STT", "href": "/resources/tts-stt/" },
-      { "title": "Home Labbing", "href": "/resources/home-labbing/" }
+      { "title": "Where to Start", "href": "/resources/getting-started/", "icon": "bi-rocket-takeoff-fill" },
+      { "title": "Models", "href": "/resources/models/", "icon": "bi-box-seam" },
+      { "title": "Coding Harnesses", "href": "/resources/coding-harnesses/", "icon": "bi-terminal-fill" },
+      { "title": "Connect Applications", "href": "/resources/connect-applications/", "icon": "bi-plug-fill" },
+      { "title": "TTS & STT", "href": "/resources/tts-stt/", "icon": "bi-mic-fill" },
+      { "title": "Home Labbing", "href": "/resources/home-labbing/", "icon": "bi-hdd-rack-fill" }
     ]
   },
   {

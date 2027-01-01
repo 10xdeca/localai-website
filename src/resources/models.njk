@@ -11,7 +11,6 @@ areaSlug: models
 
 <section class="cosmos-page-hero">
   <div class="container">
-    <p class="cosmos-section__label">{{ area.label }}</p>
     <h1 class="cosmos-section__title mb-2">{{ area.title }}</h1>
     <p class="cosmos-section__lead" style="max-width:none;">{{ area.lead }}</p>
     {% include "partials/publishedUpdated.njk" %}
@@ -31,7 +30,7 @@ areaSlug: models
     <div class="mt-5">
       <h2 class="cosmos-resource-section__title">Model Providers</h2>
       <p class="cosmos-resource-section__lead cosmos-resource-section__lead--nowrap">Who makes the models. Latest release per provider is fetched automatically at build time.</p>
-      <p class="cosmos-meta-dates cosmos-meta-dates--build">Latest Build: {{ global.buildDate | formatDate('MMM Do, YYYY') }}</p>
+      <p class="cosmos-meta-dates cosmos-meta-dates--build">Latest Build: {{ area | areaUpdated(modelProviders) | formatDate('MMM Do, YYYY') }}</p>
       {% include "partials/modelProviderCards.njk" %}
     </div>
 

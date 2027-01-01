@@ -99,7 +99,7 @@ fullWidth: true
             <h5 class="cosmos-focus-card__title">{{ area.title }}</h5>
             <p class="cosmos-focus-card__desc">{{ area.lead }}</p>
             {% if area.updated %}
-            <p class="cosmos-meta-dates">Updated: {{ area.updated | formatDate('MMM Do, YYYY') }}</p>
+            <p class="cosmos-meta-dates">Updated: {{ area | areaUpdated(modelProviders) | formatDate('MMM Do, YYYY') }}</p>
             {% else %}
             <p class="cosmos-meta-dates">Coming soon</p>
             {% endif %}

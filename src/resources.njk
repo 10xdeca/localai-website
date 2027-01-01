@@ -9,7 +9,6 @@ fullWidth: true
 <!-- ── PAGE HERO ───────────────────────────── -->
 <section class="cosmos-page-hero">
   <div class="container">
-    <p class="cosmos-section__label">{{ focusAreas.page.label }}</p>
     <h1 class="cosmos-section__title mb-2">{{ focusAreas.page.title }}</h1>
     <p class="cosmos-section__lead" style="max-width:none;">{{ focusAreas.page.lead }}</p>
   </div>
@@ -29,7 +28,7 @@ fullWidth: true
           </div>
           <p class="cosmos-resource-card__lead">{{ area.lead }}</p>
           {% if area.updated %}
-          <p class="cosmos-meta-dates">Updated: {{ area.updated | formatDate('MMM Do, YYYY') }}</p>
+          <p class="cosmos-meta-dates">Updated: {{ area | areaUpdated(modelProviders) | formatDate('MMM Do, YYYY') }}</p>
           {% else %}
           <p class="cosmos-meta-dates">Coming soon</p>
           {% endif %}
