@@ -2189,8 +2189,7 @@ h1, h2, h3, h4, h5, h6,
 .cosmos-recap-preview--linked::before { background: var(--color-card-link); }
 .cosmos-recap-preview--linked:hover,
 .cosmos-recap-preview--linked:focus-visible { border-color: var(--color-card-link); }
-.cosmos-recap-preview--linked .cosmos-recap-preview__image { width: 200px; min-width: 0; height: auto; }
-.page-event .cosmos-recap-preview--linked .cosmos-recap-preview__image { width: 300px; }
+.cosmos-recap-preview--linked .cosmos-recap-preview__image { width: 300px; min-width: 0; height: auto; }
 .cosmos-recap-preview--linked .cosmos-recap-preview__body { flex: 1 1 0; padding: 0.75rem 1.25rem; }
 .cosmos-recap-preview__heading {
   flex: 0 0 100%;
@@ -2207,9 +2206,8 @@ h1, h2, h3, h4, h5, h6,
 }
 
 @media (max-width: 575.98px) {
-  .cosmos-recap-preview--linked .cosmos-recap-preview__image { width: 40%; }
-  .page-event .cosmos-recap-preview--linked .cosmos-recap-preview__image,
-  .page-event .cosmos-recap-preview--linked .cosmos-recap-preview__body { flex: 0 0 100%; width: 100%; }
+  .cosmos-recap-preview--linked .cosmos-recap-preview__image,
+  .cosmos-recap-preview--linked .cosmos-recap-preview__body { flex: 0 0 100%; width: 100%; }
 }
 
 .cosmos-recap-preview__title {

@@ -37,11 +37,13 @@ layout: base.njk
 
 {% if linkedEvent %}
 <a href="{{ linkedEvent.url }}" class="cosmos-recap-preview cosmos-recap-preview--linked mt-4">
-  <h2 class="cosmos-recap-preview__heading"><i class="bi bi-calendar-event"></i>Read the event page for this recap<i class="bi bi-arrow-right"></i></h2>
+  <h2 class="cosmos-recap-preview__heading"><i class="bi bi-calendar-event"></i>Read the event page for this recap</h2>
   {% if linkedEvent.data.image %}<img src="{{ linkedEvent.data.image }}" alt="" class="cosmos-recap-preview__image">{% endif %}
   <div class="cosmos-recap-preview__body">
+    <span class="cosmos-badge cosmos-badge--events mb-2"><i class="bi bi-calendar-event"></i>Event</span>
     <h3 class="cosmos-recap-preview__title">{{ linkedEvent.data.title }}</h3>
-    <p class="cosmos-recap-preview__desc mb-0">Held on {{ linkedEvent.data.eventDate | formatDate }}</p>
+    <p class="cosmos-recap-preview__desc">Held on {{ linkedEvent.data.eventDate | formatDate }}</p>
+    <span class="cosmos-recap-preview__link">Read the event <i class="bi bi-arrow-right"></i></span>
   </div>
 </a>
 {%- elif eventPage %}
