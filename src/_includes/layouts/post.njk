@@ -7,7 +7,9 @@ layout: base.njk
 <p class="mb-1 text-muted">{{postDate | formatDate}}</p>
 <p class="text-primary text-opacity-75 mb-1">{{author}}</p>
 <br>
+<div class="post-content">
 {{ content | safe }}
+</div>
 
 {%- set linkedEvent = null %}
 {%- if eventPage %}
@@ -49,3 +51,5 @@ layout: base.njk
 {%- elif eventPage %}
 <p class="mt-4">Go to the <a href="{{ eventPage }}">event page</a>.</p>
 {%- endif %}
+
+{% if 'post-shot' in content %}{% include "partials/post-lightbox.njk" %}{% endif %}
