@@ -9,6 +9,7 @@ locationUrl: https://www.google.com/maps/search/?api=1&query=Inspire9%2C%2041-43
 image: /assets/images/events/localai-show-and-tell-2026.png
 ogImage: /assets/images/events/localai-show-and-tell-2026.png
 rsvpUrl: https://luma.com/hxlw2a84
+recapPost: /posts/localai-show-and-tell-2026-recap/
 ---
 
 ### {{title}}
