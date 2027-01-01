@@ -1,6 +1,6 @@
 ---
 title: localAI 2026 EOY Show & Tell Recap
-description: A great group of people, seven demos and a lot of good conversations on New Year's Eve. What a way to bring in the new year!
+description: What an incredible way to finish 2026! On New Year's Eve, a group of us got together at Inspire9 and online to share what we've been building with local AI.
 postDate: 2027-01-01
 author: Sophie A
 image: /assets/images/posts/localai-show-and-tell-2026/card.jpg
@@ -12,7 +12,7 @@ mergeGallery: true
 
 What an incredible way to finish 2026!
 
-On New Year's Eve, a great group of people got together at Inspire9 and online to share what they've been building with local AI.\
+On New Year's Eve, a group of us got together at Inspire9 and online to share what we've been building with local AI.\
 There were seven demos, two breakout rooms, and great conversations all day.
 
 It was a great way to bring in the new year.
