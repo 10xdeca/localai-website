@@ -5,14 +5,23 @@
     "footer": true
   },
   {
+    "title": "Tools",
+    "href": "/tools/",
+    "footer": true,
+    "accent": "tools",
+    "icon": "bi-tools",
+    "children": [
+      { "title": "Hardware Calculator", "sub": "What AI can I run on my machine?", "href": "/tools/hardware-calculator/", "logo": "calculator", "lead": "Pick your Mac, GPU or laptop and what you want to do, and see which open models run comfortably on it.", "linkText": "Open the calculator" },
+      { "title": "localAI WebLLM", "sub": "AI running in your browser", "href": "/tools/webllm/", "icon": "bi-window", "lead": "Chat with an AI model that runs in your web browser. Nothing to install, and it works offline after the first download.", "linkText": "Open localAI WebLLM" }
+    ]
+  },
+  {
     "title": "Resources",
     "href": "/resources/",
     "footer": true,
     "accent": "resources",
     "icon": "bi-book",
     "children": [
-      { "title": "Hardware Calculator", "sub": "What AI can I run on my machine?", "href": "/resources/calculator/", "logo": "calculator" },
-      { "title": "localAI Chat", "sub": "AI running in your browser", "href": "/resources/chat/", "icon": "bi-chat-dots", "divider": true },
       { "title": "Where to Start", "href": "/resources/getting-started/" },
       { "title": "Models", "href": "/resources/models/" },
       { "title": "Coding Harnesses", "href": "/resources/coding-harnesses/" },

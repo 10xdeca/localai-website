@@ -1,0 +1,35 @@
+---
+layout: base.njk
+title: Tools
+description: Free tools for running AI on your own computer. Find out which models your machine can run, or try one right in your browser.
+permalink: /tools/
+fullWidth: true
+---
+
+<!-- ── PAGE HERO ───────────────────────────── -->
+<section class="cosmos-page-hero">
+  <div class="container">
+    <h1 class="cosmos-section__title mb-2">Tools</h1>
+    <p class="cosmos-section__lead" style="max-width:none;">Free tools for running AI on your own computer. They run in your browser, and nothing you enter is sent anywhere.</p>
+  </div>
+</section>
+
+<!-- ── TOOL CARDS ──────────────────────────── -->
+<section class="cosmos-section">
+  <div class="container">
+    <div class="row g-4">
+      {% for item in navbar %}{% if item.title == "Tools" %}{% for tool in item.children %}
+      <div class="col-md-6">
+        <a href="{{ tool.href }}" class="cosmos-resource-card">
+          <div class="cosmos-resource-card__header">
+            {% if tool.logo %}{% include "partials/" + tool.logo + "-logo.svg" %}{% else %}<i class="bi {{ tool.icon }} cosmos-resource-card__icon" aria-hidden="true"></i>{% endif %}
+            <h2 class="cosmos-resource-card__title">{{ tool.title }}</h2>
+          </div>
+          <p class="cosmos-resource-card__lead">{{ tool.lead }}</p>
+          <span class="cosmos-focus-card__link">{{ tool.linkText }} <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+      {% endfor %}{% endif %}{% endfor %}
+    </div>
+  </div>
+</section>

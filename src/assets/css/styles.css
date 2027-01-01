@@ -203,7 +203,12 @@
 .bi-arrow-right { display: inline-block; transition: transform 0.15s ease; }
 a:hover .bi-arrow-right,
 a:focus-visible .bi-arrow-right { transform: translateX(4px); }
-@media (prefers-reduced-motion: reduce) { .bi-arrow-right { transition: none; } }
+/* The external link icon in the footer appears on hover, sliding up and out the way it points */
+.footer-external { display: inline-block; margin-left: 0.4rem; font-size: 0.8em; opacity: 0; transition: transform 0.15s ease, opacity 0.15s ease; }
+a:hover .footer-external,
+a:focus-visible .footer-external { opacity: 1; transform: translate(3px, -3px); }
+.luma-logo { width: 1em; height: 1em; vertical-align: -0.125em; }
+@media (prefers-reduced-motion: reduce) { .bi-arrow-right, .footer-external { transition: none; } }
 
 /* ─────────────────────────────────────────────────
    LOCAL FONT FALLBACK
@@ -340,6 +345,9 @@ h1, h2, h3, h4, h5, h6,
 
 .cosmos-nav-link:hover { color: var(--color-primary); }
 .cosmos-nav-link.active { color: var(--color-primary); }
+.cosmos-nav-link--tools,
+.cosmos-nav-link--tools:hover,
+.cosmos-nav-link--tools.active { color: var(--color-primary); }
 .cosmos-nav-link--resources,
 .cosmos-nav-link--resources:hover,
 .cosmos-nav-link--resources.active { color: var(--color-resources); }
@@ -378,6 +386,7 @@ h1, h2, h3, h4, h5, h6,
   color: var(--color-primary);
   background: rgba(var(--color-primary-rgb), 0.06);
 }
+.cosmos-dropdown-menu--tools .cosmos-dropdown-item { color: var(--color-primary); }
 .cosmos-dropdown-menu--resources {
   border-color: rgba(var(--color-resources-rgb), 0.25);
 }
@@ -454,7 +463,7 @@ h1, h2, h3, h4, h5, h6,
   border-top: 1px solid rgba(var(--color-primary-rgb), 0.18);
   padding: 3rem;
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
   gap: 2rem;
   transition: background 0.35s, border-color 0.35s;
 }
@@ -512,6 +521,10 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .cosmos-footer__link:hover { color: var(--color-primary); }
+/* Links take their column's colour on hover */
+.footer-col--events .cosmos-footer__link:hover { color: var(--color-events); }
+.footer-col--resources .cosmos-footer__link:hover { color: var(--color-resources); }
+.footer-col--chat .cosmos-footer__link:hover { color: var(--color-chat); }
 
 .cosmos-footer__heading-link {
   color: inherit;
@@ -520,8 +533,9 @@ h1, h2, h3, h4, h5, h6,
 }
 .cosmos-footer__heading-link:hover { opacity: 1; text-decoration: underline; }
 /* The name is always written localAI, never in capitals */
-.cosmos-footer__heading-link--brand,
 .brand-name { text-transform: none; }
+.cosmos-footer__heading-link--events { color: var(--color-events); }
+.cosmos-footer__heading-link--tools { color: var(--color-primary); }
 .cosmos-footer__heading-link--resources { color: var(--color-resources); }
 .cosmos-footer__heading-link--chat { color: var(--color-chat); }
 
@@ -554,7 +568,10 @@ h1, h2, h3, h4, h5, h6,
 .cosmos-footer__github:hover { color: var(--color-primary); }
 
 @media (max-width: 768px) {
-  #footer-main { grid-template-columns: 1fr 1fr; padding: 2rem 1.5rem; }
+  /* The name across the top, then the columns in pairs */
+  #footer-main { grid-template-columns: 1fr 1fr; gap: 2rem 1rem; padding: 2rem 1.5rem; }
+  .footer-brand { grid-column: 1 / -1; }
+  .cosmos-footer__link:has(.footer-external) { white-space: nowrap; }
   .footer-bottom { padding: 1.25rem 1.5rem; }
 }
 
@@ -2423,6 +2440,7 @@ h1, h2, h3, h4, h5, h6,
 
 .cosmos-resource-card__icon {
   font-size: 1.75rem;
+  line-height: 1;
   color: var(--color-primary);
   opacity: 0.8;
   flex-shrink: 0;
@@ -3211,6 +3229,7 @@ a.cosmos-resource-card:hover {
 /* A quiet page label: the results are the main thing */
 .calc-head { grid-area: head; display: flex; align-items: center; gap: 0.75rem; padding: 1.75rem var(--calc-gutter) 1.1rem; min-width: 0; }
 .calc-head .tool-logo { width: 44px; height: 44px; flex: none; color: var(--color-primary); }
+.cosmos-resource-card__header .tool-logo { width: 1.9rem; height: 1.9rem; flex: none; color: var(--color-primary); }
 /* Tool logos next to menu items */
 .cosmos-dropdown-item .tool-logo, .cosmos-nav-link--sub .tool-logo { width: 1.3em; height: 1.3em; margin-right: 0.45em; vertical-align: -0.3em; }
 .cosmos-dropdown-item--tool { display: flex; align-items: center; gap: 0.6rem; white-space: nowrap; padding-top: 0.7rem; padding-bottom: 0.7rem; }
@@ -3460,8 +3479,8 @@ button.calc-block__head:hover { background: rgba(var(--color-primary-rgb), 0.1);
 }
 
 /* ─────────────────────────────────────────────────
-   LOCALAI CHAT (WebLLM)
-   One chat UI (.lchat) used on /resources/chat/ and in the floating panel on desktop pages.
+   localAI WebLLM
+   One chat UI (.lchat) used on /tools/webllm/ and in the floating panel on desktop pages.
 ───────────────────────────────────────────────── */
 .tool-logo--icon { display: inline-grid; place-items: center; font-size: 1.35rem; }
 .cosmos-nav-link--sub .tool-logo--icon { font-size: 1em; }

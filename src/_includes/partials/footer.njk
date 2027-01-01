@@ -9,22 +9,22 @@
     </div>
 
     {% for col in footer.columns %}
-    <div class="footer-col">
+    <div class="footer-col{% if col.headingAccent %} footer-col--{{ col.headingAccent }}{% endif %}">
       <h6 class="cosmos-footer__heading">
-        <a href="{{ col.headingHref }}" class="cosmos-footer__heading-link{% if col.brand %} cosmos-footer__heading-link--brand{% endif %}{% if col.headingAccent %} cosmos-footer__heading-link--{{ col.headingAccent }}{% endif %}">
+        <a href="{{ col.headingHref }}" class="cosmos-footer__heading-link{% if col.headingAccent %} cosmos-footer__heading-link--{{ col.headingAccent }}{% endif %}">
           {% if col.headingIcon %}<i class="bi {{ col.headingIcon }} me-1"></i>{% endif %}{{ col.heading }}
         </a>
       </h6>
       <ul class="cosmos-footer__links">
         {% if col.fromNavbar %}
-          {% for item in navbar %}{% if item.children %}{% for child in item.children %}
+          {% for item in navbar %}{% if item.children and item.title == col.heading %}{% for child in item.children %}
           <li><a href="{{ child.href }}" class="cosmos-footer__link">{{ child.title }}</a></li>
           {% endfor %}{% endif %}{% endfor %}
         {% else %}
           {% for link in col.links %}
           <li>
             <a href="{{ link.href }}" class="cosmos-footer__link"{% if link.external %} target="_blank" rel="noopener"{% endif %}>
-              {% if link.icon %}<i class="bi {{ link.icon }} me-1"></i>{% endif %}{{ link.label }}
+              {% if link.logo %}{% include "partials/" + link.logo + "-logo.svg" %}{% elif link.icon %}<i class="bi {{ link.icon }} me-1"></i>{% endif %}{{ link.label }}{% if link.externalIcon %}<i class="bi bi-box-arrow-up-right footer-external"></i>{% endif %}
             </a>
           </li>
           {% endfor %}
