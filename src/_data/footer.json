@@ -2,7 +2,8 @@
   "tagline": "A community for running AI offline and completely privately on your own computer.",
   "columns": [
     {
-      "heading": "local AI",
+      "heading": "localAI",
+      "brand": true,
       "headingHref": "/",
       "links": [
         { "label": "About", "href": "/about/" },
@@ -30,7 +31,7 @@
       ]
     }
   ],
-  "copyright": "local AI",
+  "copyright": "localAI",
   "github": {
     "label": "10xdeca/localai-website",
     "href": "https://github.com/10xdeca/localai-xdeca-website"

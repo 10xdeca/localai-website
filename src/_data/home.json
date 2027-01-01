@@ -1,6 +1,6 @@
 {
   "hero": {
-    "title": "local AI",
+    "title": "localAI",
     "lead": "We run events, maintain curated resource lists, and host open discussion for running AI on your own device, offline, privately, and without token costs.",
     "ctas": [
       { "label": "Upcoming Events", "href": "/events/", "accent": "events", "icon": "bi-calendar-event" },

@@ -1,6 +1,6 @@
-# local AI Group — Website
+# localAI website
 
-Website for [local AI Group](https://localai.xdeca.com), a community for people curious about running AI on their own computer. Offline, private, and free. Part of [xdeca.com](https://xdeca.com).
+Website for [localAI](https://localai.xdeca.com), a community for people curious about running AI on their own computer. Offline, private, and free. Part of [xdeca.com](https://xdeca.com).
 
 ## Stack
 

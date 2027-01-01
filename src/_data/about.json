@@ -1,6 +1,6 @@
 {
   "hero": {
-    "title": "About local AI",
+    "title": "About localAI",
     "lead": "A community for anyone interested in running AI on their own machine, offline, privately, and without token costs."
   },
   "whatIsLocalAI": {
@@ -25,7 +25,7 @@
     }
   ],
   "whatWeDo": {
-    "title": "What local AI does",
+    "title": "What localAI does",
     "cards": [
       {
         "icon": "bi-calendar-event-fill",

@@ -75,7 +75,7 @@ module.exports = function (eleventyConfig) {
     const lines = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
-      'PRODID:-//local AI//events//EN',
+      'PRODID:-//localAI//events//EN',
       'CALSCALE:GREGORIAN',
       'METHOD:PUBLISH',
       'BEGIN:VEVENT',
