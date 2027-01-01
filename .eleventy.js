@@ -459,6 +459,9 @@ module.exports = function (eleventyConfig) {
   });
 
   // Date formatting filter - uses site.json dateFormat as default
+  // The day this build ran, in the site timezone (Netlify builds in UTC)
+  eleventyConfig.addShortcode("buildDate", () => dayjs().tz(SITE_TIMEZONE).format("YYYY-MM-DD"));
+
   eleventyConfig.addFilter("formatDate", function (dateInput, format) {
     if (!dateInput) return '';
     try {

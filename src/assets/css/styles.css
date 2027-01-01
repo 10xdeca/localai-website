@@ -461,15 +461,19 @@ h1, h2, h3, h4, h5, h6,
 
 .cosmos-footer__brand-name {
   font-family: 'Orbitron', monospace;
-  font-size: 0.88rem;
+  font-size: 1.1rem;
   font-weight: 700;
   color: var(--color-primary);
   letter-spacing: 0.04em;
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   margin-bottom: 0.75rem;
   text-decoration: none;
   transition: color 0.35s;
 }
+
+.cosmos-footer__brand-icon { height: 1.3rem; width: auto; }
 
 .cosmos-footer__tagline {
   font-size: 0.875rem;
@@ -531,11 +535,13 @@ h1, h2, h3, h4, h5, h6,
   flex-wrap: wrap;
   gap: 0.5rem;
   font-family: 'Share Tech Mono', monospace;
-  font-size: 0.65rem;
-  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
   color: var(--color-text-muted);
   transition: background 0.35s, color 0.35s;
 }
+
+.footer-bottom__date { font-weight: 700; color: var(--color-text); }
 
 .cosmos-footer__github {
   display: inline-flex;

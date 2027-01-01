@@ -1,6 +1,6 @@
 {
   "name": "localai-xdeca-website",
-  "version": "1.15.0",
+  "version": "1.16.0",
   "description": "Website for localAI — a community for running AI offline and privately on your own computer. Part of xdeca.com.",
   "private": true,
   "scripts": {
