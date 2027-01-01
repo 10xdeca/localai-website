@@ -2,14 +2,22 @@
   "tagline": "A community for running AI offline and completely privately on your own computer.",
   "columns": [
     {
-      "heading": "localAI",
-      "brand": true,
-      "headingHref": "/",
+      "heading": "Meet up",
+      "headingHref": "/events/",
+      "headingIcon": "bi-people",
+      "headingAccent": "events",
       "links": [
-        { "label": "About", "href": "/about/" },
         { "label": "Events", "href": "/events/", "icon": "bi-calendar-event" },
-        { "label": "lu.ma/localai", "href": "https://lu.ma/localai", "external": true }
+        { "label": "lu.ma/localai", "href": "https://lu.ma/localai", "logo": "luma", "external": true, "externalIcon": true },
+        { "label": "About", "href": "/about/", "icon": "bi-question-circle" }
       ]
+    },
+    {
+      "heading": "Tools",
+      "headingHref": "/tools/",
+      "headingIcon": "bi-tools",
+      "headingAccent": "tools",
+      "fromNavbar": true
     },
     {
       "heading": "Resources",

@@ -37,7 +37,8 @@
         pages: {
           events: "/events/ (meetups and workshops)",
           posts: "/posts/ (news and recaps)",
-          resources: "/resources/ (curated guides and tools)",
+          tools: "/tools/ (hardware calculator, and localAI WebLLM, an AI chat that runs in the browser)",
+          resources: "/resources/ (curated guides)",
           community: "/community/ (group chats and newsletter)",
           contact: "/contact/"
         }

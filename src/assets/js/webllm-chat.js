@@ -1,7 +1,7 @@
 // /assets/js/webllm-chat.js: the localAI chat. A small open model runs in the visitor's own browser with
 // WebLLM (WebGPU). Every question is answered from the site's own content (chat-index.json, searched here),
 // and Qwen models can also act on the site with the same tools WebMCP agents get (webmcp.js).
-// It lives on /resources/chat/ and, on laptops and desktops, as a floating chat on every other page. The
+// It lives on /tools/webllm/ and, on laptops and desktops, as a floating chat on every other page. The
 // model stays loaded in a service worker (webllm-sw.js) and the conversation in sessionStorage, so both
 // carry on as the visitor moves around.
 (function () {
@@ -143,7 +143,7 @@
 
   // ---------- Searching the site (retrieval for every answer) ----------
 
-  const MAIN_PAGES = ["/", "/events/", "/posts/", "/resources/", "/resources/calculator/", "/resources/chat/", "/community/", "/about/", "/contact/"];
+  const MAIN_PAGES = ["/", "/events/", "/posts/", "/resources/", "/tools/", "/tools/hardware-calculator/", "/tools/webllm/", "/community/", "/about/", "/contact/"];
   const realPages = new Set(MAIN_PAGES);
   const STOP_WORDS = new Set("a an and are as at be by can could do does for from get got have how i if in is it its me my of on or our should so that the their there this to us was we what when where which who will with would you your about any some just like want".split(" "));
   const words = (s) => String(s).toLowerCase().replace(/[^a-z0-9.+#]+/g, " ").split(" ").filter((w) => w.length > 1 && !STOP_WORDS.has(w));
@@ -236,7 +236,9 @@
   const PLACES = [
     [/\bevents?\b|workshops?|meetups?/i, "/events/", "Events"],
     [/\bposts?\b|news|blog/i, "/posts/", "Posts"],
-    [/calculator|what can i run/i, "/resources/calculator/", "the Hardware Calculator"],
+    [/calculator|what can i run/i, "/tools/hardware-calculator/", "the Hardware Calculator"],
+    [/\bweb ?llm\b/i, "/tools/webllm/", "localAI WebLLM"],
+    [/\btools\b/i, "/tools/", "Tools"],
     [/\bmodels?\b/i, "/resources/models/", "Models"],
     [/where to start|getting started|start/i, "/resources/getting-started/", "Where to Start"],
     [/resources?|guides?/i, "/resources/", "Resources"],
@@ -766,7 +768,7 @@ For each function call, return a json object with function name and arguments wi
     for (const m of chat.history) {
       if (m.tool) continue;
       const text = m.role === "user" ? m.content : visible(m.content);
-      if (text) lines.push(`**${m.role === "user" ? "You" : "localAI Chat"}**`, "", text, "");
+      if (text) lines.push(`**${m.role === "user" ? "You" : "localAI WebLLM"}**`, "", text, "");
     }
     return lines.join("\n").trim();
   }
@@ -1397,12 +1399,12 @@ For each function call, return a json object with function name and arguments wi
           </div>
           ${error ? `<p class="lchat__error" role="alert">${esc(error)}</p>` : ""}
           <button type="button" class="btn btn-primary lchat__start" data-start>Start the chat</button>
-          <p class="lchat__muted lchat__small" data-card-fine>A one-time ${sizeText(m)} download, saved in your browser (<a href="/resources/chat/#storage">where?</a>). Then it works offline, and nothing you type leaves your computer.</p>
+          <p class="lchat__muted lchat__small" data-card-fine>A one-time ${sizeText(m)} download, saved in your browser (<a href="/tools/webllm/#storage">where?</a>). Then it works offline, and nothing you type leaves your computer.</p>
         </div>`;
       // Nothing to download if it's already saved
       savedModels().then((saved) => {
         const fine = intro.querySelector("[data-card-fine]");
-        if (fine && saved.includes(m)) fine.innerHTML = `Already saved in your browser (<a href="/resources/chat/#storage">where?</a>), so it starts quickly. It works offline, and nothing you type leaves your computer.`;
+        if (fine && saved.includes(m)) fine.innerHTML = `Already saved in your browser (<a href="/tools/webllm/#storage">where?</a>), so it starts quickly. It works offline, and nothing you type leaves your computer.`;
       });
     }
 
@@ -1463,7 +1465,7 @@ For each function call, return a json object with function name and arguments wi
               <button type="button" class="lchat__link" data-delete="${m.id}" aria-label="Delete ${m.name}">Delete</button></li>`,
           )
           .join("")}</ul>
-        <p class="lchat__muted lchat__small">They stay until you delete them. <a href="/resources/chat/#storage">Where are they stored?</a></p>`;
+        <p class="lchat__muted lchat__small">They stay until you delete them. <a href="/tools/webllm/#storage">Where are they stored?</a></p>`;
     }
 
     // Two clicks, so a 2 GB download can't go with one slip
@@ -1839,7 +1841,7 @@ For each function call, return a json object with function name and arguments wi
         chat = mount(panel, {
           compact: true,
           title: "Ask localAI",
-          actions: `<a href="/resources/chat/" class="lchat__icon-btn" title="Open the full chat page"><i class="bi bi-arrows-angle-expand" aria-hidden="true"></i><span class="visually-hidden">Open the full chat page</span></a>
+          actions: `<a href="/tools/webllm/" class="lchat__icon-btn" title="Open the full chat page"><i class="bi bi-arrows-angle-expand" aria-hidden="true"></i><span class="visually-hidden">Open the full chat page</span></a>
             <button type="button" class="lchat__icon-btn" data-close title="Close"><i class="bi bi-x-lg" aria-hidden="true"></i><span class="visually-hidden">Close the chat</span></button>`,
         });
         panel.querySelector("[data-close]").addEventListener("click", close);

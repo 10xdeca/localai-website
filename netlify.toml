@@ -13,3 +13,14 @@
   command = "npx @11ty/eleventy --serve"
   targetPort = 8080
   port = 8888
+
+# The tools moved from /resources/ to /tools/ in January 2027. Keep the old links working.
+[[redirects]]
+  from = "/resources/chat/"
+  to = "/tools/webllm/"
+  status = 301
+
+[[redirects]]
+  from = "/resources/calculator/"
+  to = "/tools/hardware-calculator/"
+  status = 301

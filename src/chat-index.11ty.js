@@ -80,26 +80,26 @@ class ChatIndex {
     add({
       kind: "tool",
       title: calculator.page.title,
-      url: "/resources/calculator/",
+      url: "/tools/hardware-calculator/",
       text: `${calculator.page.title}: ${calculator.page.subtitle} ${calculator.page.lead} It detects your Mac, laptop or graphics card and lists which open models run well on it, for chat and coding, images, speech to text and text to speech.`,
     });
     add({
       kind: "tool",
-      title: "localAI Chat",
-      url: "/resources/chat/",
-      text: "localAI Chat: a small AI model that runs in your web browser with WebLLM and WebGPU. Nothing to install, it works offline after the first download, and nothing you type leaves your computer.",
+      title: "localAI WebLLM",
+      url: "/tools/webllm/",
+      text: "localAI WebLLM: a small AI model that runs in your web browser with WebLLM and WebGPU. Nothing to install, it works offline after the first download, and nothing you type leaves your computer.",
     });
 
     add({
       kind: "tool",
       title: "WebMCP on the localAI website",
-      url: "/resources/chat/",
-      text: "WebMCP: yes, the localAI website supports WebMCP, a way for AI agents in the browser to use a site's tools. The site offers tools to list events and posts, search the site, open pages, add events to a calendar, list resource guides and get the group chat links. localAI Chat uses these same tools.",
+      url: "/tools/webllm/",
+      text: "WebMCP: yes, the localAI website supports WebMCP, a way for AI agents in the browser to use a site's tools. The site offers tools to list events and posts, search the site, open pages, add events to a calendar, list resource guides and get the group chat links. localAI WebLLM uses these same tools.",
     });
     add({
       kind: "tool",
-      title: "Where the localAI Chat model is stored",
-      url: "/resources/chat/",
+      title: "Where the localAI WebLLM model is stored",
+      url: "/tools/webllm/",
       text: "Storage and deleting the model: the model is saved inside your web browser on your computer, as site data, not as a file in your Downloads folder. It takes up about 300 MB to 5 GB, and models you switched away from stay saved too. It is not deleted automatically on a timer: it stays until you delete it or clear site data, though a browser can remove it if the disk gets very full, and Safari can clear it if you don't visit for a while. To delete it, open the model list in the chat and choose Delete next to the model, or clear this site's data in your browser settings. Your chats are saved in this browser too, never sent anywhere, and can be deleted in the chat's Settings.",
     });
 
