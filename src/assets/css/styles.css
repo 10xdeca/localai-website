@@ -198,6 +198,14 @@
 }
 
 /* ─────────────────────────────────────────────────
+   ARROWS — every arrow that goes to a page slides right on hover
+───────────────────────────────────────────────── */
+.bi-arrow-right { display: inline-block; transition: transform 0.15s ease; }
+a:hover .bi-arrow-right,
+a:focus-visible .bi-arrow-right { transform: translateX(4px); }
+@media (prefers-reduced-motion: reduce) { .bi-arrow-right { transition: none; } }
+
+/* ─────────────────────────────────────────────────
    LOCAL FONT FALLBACK
 ───────────────────────────────────────────────── */
 
@@ -1440,12 +1448,10 @@ h1, h2, h3, h4, h5, h6,
   align-items: center;
   gap: 0.3rem;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  transition: gap 0.15s ease;
 }
 .cosmos-audience-card__body { color: #5a5a5a; }
 [data-bs-theme="dark"] .cosmos-audience-card__body { color: #a0a0a0; }
 
-.cosmos-audience-card__link:hover { gap: 0.55rem; }
 
 /* Events variant */
 .cosmos-audience-card--events {
@@ -1575,9 +1581,8 @@ h1, h2, h3, h4, h5, h6,
   color: var(--color-primary);
   text-decoration: none;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  transition: gap 0.15s ease;
 }
-.cosmos-view-all:hover { gap: 0.7rem; color: var(--color-primary-dark); }
+.cosmos-view-all:hover { color: var(--color-primary-dark); }
 .cosmos-view-all--events { color: var(--color-events); }
 .cosmos-view-all--events:hover { color: var(--color-events); opacity: 0.75; }
 .cosmos-view-all--resources { color: var(--color-resources); }
@@ -2045,10 +2050,9 @@ h1, h2, h3, h4, h5, h6,
   color: var(--color-primary);
   text-decoration: none;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  transition: gap 0.15s ease;
   margin-top: auto;
 }
-.cosmos-event-card__btn:hover { gap: 0.65rem; color: var(--color-primary-dark); }
+.cosmos-event-card__btn:hover { color: var(--color-primary-dark); }
 
 /* Event card red overrides inside the events section */
 .cosmos-section--dots-events .cosmos-event-card::before { background: var(--color-events); }
@@ -2152,10 +2156,9 @@ h1, h2, h3, h4, h5, h6,
   color: var(--color-primary);
   text-decoration: none;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  transition: gap 0.15s ease;
   margin-top: auto;
 }
-.cosmos-post-card__link:hover { gap: 0.65rem; color: var(--color-primary-dark); }
+.cosmos-post-card__link:hover { color: var(--color-primary-dark); }
 
 .cosmos-recap-preview {
   display: flex;
@@ -2333,12 +2336,7 @@ h1, h2, h3, h4, h5, h6,
   margin-top: auto;
 }
 
-.cosmos-focus-card__link .bi-arrow-right {
-  transition: transform 0.15s ease;
-  flex-shrink: 0;
-}
-
-.cosmos-focus-card:hover .cosmos-focus-card__link .bi-arrow-right { transform: translateX(4px); }
+.cosmos-focus-card__link .bi-arrow-right { flex-shrink: 0; }
 
 /* ─────────────────────────────────────────────────
    RESOURCE PAGE
@@ -2458,7 +2456,6 @@ a.cosmos-resource-card:hover {
   background: var(--color-surface);
 }
 
-a.cosmos-resource-card:hover .cosmos-focus-card__link .bi-arrow-right { transform: translateX(4px); }
 
 /* Individual tool/link cards within a focus area page */
 .cosmos-tool-card {
